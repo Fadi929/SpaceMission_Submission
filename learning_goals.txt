@@ -1,0 +1,3 @@
+1. For studying the working of git and github
+2. For studying working of API
+3. For learning about the platforms like postman , bruno which are used for api testing 
